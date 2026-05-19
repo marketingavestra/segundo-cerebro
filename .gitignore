@@ -1,0 +1,27 @@
+# Credenciais e dados sensíveis
+credenciais.md
+**/credenciais.md
+*.env
+.env.*
+secrets.md
+tokens.md
+
+# Dados de clientes reais (nunca versionar)
+# Remova esta linha se quiser versionar clientes no mesmo repo
+# agencia-marketing/clientes/
+
+# Arquivos do sistema
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build e cache
+dist/
+build/
+.cache/
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
